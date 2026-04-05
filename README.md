@@ -41,13 +41,6 @@ Ces comportements sont définis dans la classe `Vehicle` et combinés dans les s
 
 ---
 
-## 🎥 Vidéo
-
-👉 Lien YouTube : https://youtu.be/swOYQDowWmw
-
-
----
-
 ## 🧍 MON EXPERIENCE
 
 J’ai choisi de faire un jeu inspiré de Slither parce que c’est un bon cas d’usage pour appliquer les steering behaviors. Ça permet d’avoir plusieurs agents en mouvement avec des comportements différents.
